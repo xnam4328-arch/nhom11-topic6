@@ -1,0 +1,4 @@
+﻿Method,Videos,Frames,Frame ROC-AUC (%),Frame AP (%),Pixel ROC-AUC (%),Mean IoU (%),Speed (FPS)
+frame_diff,12,2010,89.85,97.25,96.85,24.36,4158.2
+ae2d,12,2010,72.7,91.04,92.41,9.25,50.7
+convlstm,12,2010,71.82,89.5,92.2,12.64,15.7

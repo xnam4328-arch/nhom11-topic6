@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+data/
+demo_videos/
+yolov8n.pt
+*.zip
+.DS_Store
+._*
+Thumbs.db
+
+KICH_BAN_THUYET_TRINH.md
